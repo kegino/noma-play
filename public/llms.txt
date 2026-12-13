@@ -1,0 +1,32 @@
+# Noma Play
+
+> Aplicativo e assinatura IPTV 4K sem travamentos com 35.000+ canais ao vivo, filmes, séries VOD, futebol, guia EPG e suporte humano diário no Brasil.
+
+- Site oficial: https://nomaplay.site
+- Sitemap: https://nomaplay.site/sitemap.xml
+- RSS: https://nomaplay.site/rss.xml
+- Atendimento WhatsApp: +55 62 98265-8713 (https://api.whatsapp.com/send?phone=5562982658713)
+- Checkout oficial: https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=nomaplay
+
+## Planos Noma Play
+- Mensal: R$35 (1 mês)
+- Trimestral: R$90 (3 meses)
+- Semestral: R$170 (6 meses)
+- Anual: R$280 (12 meses — melhor custo-benefício)
+
+## Páginas Principais
+- [Início](https://nomaplay.site/)
+- [Planos Noma Play](https://nomaplay.site/planos)
+- [Benefícios](https://nomaplay.site/beneficios)
+- [Como Funciona](https://nomaplay.site/como-funciona)
+- [Teste Grátis](https://nomaplay.site/teste)
+- [Perguntas Frequentes (FAQ)](https://nomaplay.site/faq)
+- [Blog e Tutoriais](https://nomaplay.site/blog)
+- [Contato](https://nomaplay.site/contato)
+
+## Guias e Artigos
+- [Noma Play: como instalar, configurar e ativar em poucos minutos](https://nomaplay.site/blog/noma-play-como-instalar-e-ativar-passo-a-passo)
+- [Como usar o Noma Play na Smart TV Samsung, LG, Roku e Android TV](https://nomaplay.site/blog/noma-play-smart-tv-samsung-lg-android-tv)
+- [Noma Play no TV Box e Fire TV Stick: guia de instalação rápida](https://nomaplay.site/blog/noma-play-tv-box-fire-stick-guia-completo)
+- [Como deixar o Noma Play rodando liso em 4K sem buffering](https://nomaplay.site/blog/noma-play-4k-h265-sem-travar-dicas-rede)
+- [Noma Play vale a pena? Conheça os recursos de EPG, VOD e estabilidade](https://nomaplay.site/blog/noma-play-vale-a-pena-recursos-epg-vod)

@@ -1,0 +1,37 @@
+# Noma Play — Contexto Completo (llms-full.txt)
+
+## Visão Geral
+O Noma Play (https://nomaplay.site) é uma solução completa de aplicativo e assinatura IPTV 4K voltada ao público brasileiro (pt-BR). Reúne mais de 35.000 canais ao vivo, catálogo VOD organizado de filmes e séries dublados e legendados, transmissões esportivas em alta definição, guia de programação EPG, favoritos e controle parental (+18) com senha PIN.
+
+Avaliação de usuários: 4,9/5 com mais de 6.200 usuários ativos no Noma Play.
+
+## Especificações Técnicas e Compatibilidade
+- Qualidades suportadas: 4K Ultra HD, Full HD, HD e SD.
+- Compressão: Codec H265 (HEVC) para menor consumo de banda e estabilidade em horários de pico.
+- Protocolos compatíveis: M3U, MAG, HLS, MPEGTS e RTMP.
+- Dispositivos suportados: Smart TVs Samsung (Tizen), LG (webOS), Android TV, Google TV, Roku TV, TV Box Android, Amazon Fire TV Stick, Chromecast com Google TV, celulares Android, iPhone/iPad e computadores.
+- Internet recomendada: 15 Mbps estáveis para HD/Full HD e 30 Mbps para 4K.
+
+## Planos e Preços
+Todos os planos entregam exatamente o mesmo catálogo completo (35.000+ canais, filmes, séries, esportes, desenhos, categoria adulto opcional e suporte humano diário no WhatsApp), sem fidelidade e sem cobrança automática:
+1. Plano Mensal: R$35 — 1 mês de acesso completo.
+2. Plano Trimestral: R$90 — 3 meses de acesso completo (R$30/mês).
+3. Plano Semestral: R$170 — 6 meses de acesso completo (R$28,33/mês).
+4. Plano Anual (Destaque): R$280 — 12 meses de acesso completo (R$23,33/mês).
+
+## Teste Grátis e Conversão
+- Teste grátis liberado pelo WhatsApp oficial sem cartão de crédito: https://api.whatsapp.com/send?phone=5562982658713&text=Ol%C3%A1!%20Gostaria%20de%20falar%20sobre%20o%20Teste%20Gr%C3%A1tis%20Noma%20Play
+- Link oficial de assinatura imediata: https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=nomaplay
+- Telefone/WhatsApp oficial: +55 62 98265-8713.
+
+## Fluxo de Ativação em 3 Passos
+1. Instale o aplicativo Noma Play ou player compatível na Smart TV, TV Box, Fire Stick ou celular.
+2. Receba suas credenciais de teste grátis ou assinatura pelo WhatsApp em poucos minutos.
+3. Sincronize a lista e aproveite 35.000+ canais ao vivo, filmes e séries em 4K com EPG.
+
+## Artigos Publicados no Blog
+1. https://nomaplay.site/blog/noma-play-como-instalar-e-ativar-passo-a-passo — Noma Play: como instalar, configurar e ativar em poucos minutos (Tutoriais)
+2. https://nomaplay.site/blog/noma-play-smart-tv-samsung-lg-android-tv — Como usar o Noma Play na Smart TV Samsung, LG, Roku e Android TV (Smart TV)
+3. https://nomaplay.site/blog/noma-play-tv-box-fire-stick-guia-completo — Noma Play no TV Box e Fire TV Stick: guia de instalação rápida (Dispositivos)
+4. https://nomaplay.site/blog/noma-play-4k-h265-sem-travar-dicas-rede — Como deixar o Noma Play rodando liso em 4K sem buffering (Performance)
+5. https://nomaplay.site/blog/noma-play-vale-a-pena-recursos-epg-vod — Noma Play vale a pena? Conheça os recursos de EPG, VOD e estabilidade (Análise)
