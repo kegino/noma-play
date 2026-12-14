@@ -23,7 +23,7 @@ export function SiteFooter() {
                 height={42}
                 loading="lazy"
                 decoding="async"
-                className="size-10 rounded-full ring-2 ring-cyan-400/40"
+                className="size-10 ring-cyan-400/40 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
               />
               <div>
                 <span className="font-display text-xl font-bold text-[#ECFEFF]">

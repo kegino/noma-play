@@ -38,7 +38,7 @@ export function SiteHeader() {
             width={40}
             height={40}
             decoding="async"
-            className="size-10 rounded-full ring-2 ring-cyan-400/40 shadow-[0_0_20px_-4px_rgba(6,182,212,0.7)] transition-transform duration-200 group-hover:scale-105"
+            className="size-10 ring-cyan-400/40 shadow-[0_0_20px_-4px_rgba(6,182,212,0.7)] transition-transform duration-200 group-hover:scale-105 drop-shadow-sm"
           />
           <div className="flex flex-col leading-none">
             <span className="font-display text-lg font-bold tracking-tight text-[#ECFEFF]">
