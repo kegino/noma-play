@@ -90,7 +90,7 @@ export function Hero() {
 
           {/* Social Proof */}
           <div className="mt-7 inline-flex flex-wrap items-center justify-center gap-2.5 rounded-full border border-cyan-400/20 bg-[#051317]/75 px-4 py-2 text-sm backdrop-blur-md">
-            <div className="flex items-center gap-0.5 text-[#2DD4BF]" aria-label="Avaliação 4,9 de 5 estrelas">
+            <div className="flex items-center gap-0.5 text-[#2DD4BF]" role="img" aria-label="Avaliação 4,9 de 5 estrelas">
               {Array.from({ length: 5 }).map((_, i) => (
                 <Star key={i} className="size-4 fill-current" aria-hidden="true" />
               ))}

@@ -29,7 +29,6 @@ export function SiteHeader() {
         <Link
           to="/"
           className="group flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded-full pr-2"
-          aria-label="Noma Play — Página inicial"
         >
           <img
             src="/logo.webp"
