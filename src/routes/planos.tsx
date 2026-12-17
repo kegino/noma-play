@@ -8,7 +8,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const TITLE = "Planos Noma Play — Assinatura IPTV 4K a partir de R$35/mês";
 const DESCRIPTION =
-  "Confira os planos Noma Play: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. 35.000+ canais ao vivo, filmes, séries e esportes em 4K H265.";
+  "Confira os planos Noma Play: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. 35.000+ canais ao vivo, filmes, séries e esportes em 4K H265.";
 
 export const Route = createFileRoute("/planos")({
   head: () => ({

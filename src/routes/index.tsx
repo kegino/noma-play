@@ -9,8 +9,8 @@ import {
   Download,
   KeyRound,
   PlayCircle,
-  ArrowRight,
-} from "lucide-react";
+  ArrowRight
+        } from "lucide-react";
 import { pageMeta, SITE_URL } from "@/lib/seo";
 import { Hero } from "@/components/Hero";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -30,43 +30,43 @@ const BENTO_CAPABILITIES = [
     tag: "Zapping Instantâneo",
     title: "Troca rápida de canais sem espera",
     description:
-      "Interface leve projetada para abrir canais ao vivo em frações de segundo, sem menus lentos ou congelamentos ao navegar pela grade.",
-  },
+      "Interface leve projetada para abrir canais ao vivo em frações de segundo, sem menus lentos ou congelamentos ao navegar pela grade."
+        },
   {
     icon: Film,
     tag: "Biblioteca VOD",
     title: "Filmes e séries organizados por gênero",
     description:
-      "Acervo sob demanda atualizado continuamente com capas, sinopses, busca ágil e opções dubladas e legendadas em alta definição.",
-  },
+      "Acervo sob demanda atualizado continuamente com capas, sinopses, busca ágil e opções dubladas e legendadas em alta definição."
+        },
   {
     icon: Cpu,
     tag: "Codec H265 4K",
     title: "Fluidez Ultra HD mesmo em redes comuns",
     description:
-      "Compressão moderna H265 combinada com rotas otimizadas no Brasil para manter estabilidade em finais esportivas e estreias.",
-  },
+      "Compressão moderna H265 combinada com rotas otimizadas no Brasil para manter estabilidade em finais esportivas e estreias."
+        },
   {
     icon: CalendarClock,
     tag: "Guia EPG",
     title: "Programação em tempo real na tela",
     description:
-      "Consulte o que está passando agora e o que vem na sequência em cada canal diretamente pelo controle remoto da sua TV.",
-  },
+      "Consulte o que está passando agora e o que vem na sequência em cada canal diretamente pelo controle remoto da sua TV."
+        },
   {
     icon: Lock,
     tag: "Controle Familiar",
     title: "Favoritos e bloqueio parental por PIN",
     description:
-      "Salve seus canais preferidos no topo da tela e proteja a categoria adulto (+18) com senha personalizada para total tranquilidade.",
-  },
+      "Salve seus canais preferidos no topo da tela e proteja a categoria adulto (+18) com senha personalizada para total tranquilidade."
+        },
   {
     icon: Headphones,
     tag: "Atendimento Humano",
     title: "Configuração assistida no WhatsApp",
     description:
-      "Pessoas reais disponíveis todos os dias para orientar a instalação no seu aparelho, ajustar o player e tirar dúvidas sem robôs.",
-  },
+      "Pessoas reais disponíveis todos os dias para orientar a instalação no seu aparelho, ajustar o player e tirar dúvidas sem robôs."
+        },
 ];
 
 const ACTIVATION_STEPS = [
@@ -75,22 +75,22 @@ const ACTIVATION_STEPS = [
     icon: Download,
     title: "Instale o Noma Play no seu dispositivo",
     description:
-      "Baixe o aplicativo compatível na sua Smart TV Samsung, LG, Android TV, TV Box, Fire TV Stick ou celular com orientação do nosso suporte.",
-  },
+      "Baixe o aplicativo compatível na sua Smart TV Samsung, LG, Android TV, TV Box, Fire TV Stick ou celular com orientação do nosso suporte."
+        },
   {
     step: "02",
     icon: KeyRound,
     title: "Receba seu login e teste no WhatsApp",
     description:
-      "Chame nossa equipe em um toque e receba suas credenciais configuradas em poucos minutos — sem cartão de crédito e sem burocracia.",
-  },
+      "Chame nossa equipe em um toque e receba suas credenciais configuradas em poucos minutos — sem cartão de crédito e sem burocracia."
+        },
   {
     step: "03",
     icon: PlayCircle,
     title: "Assista 35.000+ canais, filmes e séries em 4K",
     description:
-      "Sincronize a grade com EPG e VOD organizados e aproveite esportes ao vivo, cinema e programação completa sem travamentos.",
-  },
+      "Sincronize a grade com EPG e VOD organizados e aproveite esportes ao vivo, cinema e programação completa sem travamentos."
+        },
 ];
 
 const productSchema = {
@@ -100,23 +100,16 @@ const productSchema = {
   description: DESCRIPTION,
   image: `${SITE_URL}/og-image.webp`,
   brand: { "@type": "Brand", name: "Noma Play" },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    bestRating: "5",
-    worstRating: "1",
-    reviewCount: "6210",
-  },
   offers: {
     "@type": "AggregateOffer",
     priceCurrency: "BRL",
     lowPrice: "35",
-    highPrice: "280",
+    highPrice: "300",
     offerCount: "4",
     availability: "https://schema.org/InStock",
-    url: `${SITE_URL}/planos`,
-  },
-};
+    url: `${SITE_URL}/planos`
+        }
+        };
 
 const homeFaqSchema = {
   "@context": "https://schema.org",
@@ -124,9 +117,9 @@ const homeFaqSchema = {
   mainEntity: HOME_FAQ.map((item) => ({
     "@type": "Question",
     name: item.q,
-    acceptedAnswer: { "@type": "Answer", text: item.a },
-  })),
-};
+    acceptedAnswer: { "@type": "Answer", text: item.a }
+        }))
+        };
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -134,10 +127,10 @@ export const Route = createFileRoute("/")({
     scripts: [
       { type: "application/ld+json", children: JSON.stringify(productSchema) },
       { type: "application/ld+json", children: JSON.stringify(homeFaqSchema) },
-    ],
-  }),
-  component: HomePage,
-});
+    ]
+        }),
+  component: HomePage
+        });
 
 function HomePage() {
   return (

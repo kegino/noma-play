@@ -22,7 +22,7 @@ export const HOME_FAQ: FaqItem[] = [
   },
   {
     q: "Quais são os planos disponíveis no Noma Play?",
-    a: "Temos quatro opções com o mesmo catálogo completo de 35.000+ canais, filmes e séries: Mensal por R$35 (1 mês), Trimestral por R$90 (3 meses), Semestral por R$170 (6 meses) e Anual por R$280 (12 meses). Nenhum plano exige fidelidade.",
+    a: "Temos quatro opções com o mesmo catálogo completo de 35.000+ canais, filmes e séries: Mensal por R$35 (1 mês), Trimestral por R$100 (3 meses), Semestral por R$170 (6 meses) e Anual por R$300 (12 meses). Nenhum plano exige fidelidade.",
   },
   {
     q: "O aplicativo tem guia de programação (EPG) e bloqueio para canais adultos?",

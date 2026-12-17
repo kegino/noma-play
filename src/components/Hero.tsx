@@ -52,7 +52,7 @@ export function Hero() {
               <span key={platform} className="flex items-center gap-2 text-xs font-medium text-[#ECFEFF]/90">
                 <span>{platform}</span>
                 {idx < PLATFORMS.length - 1 && (
-                  <span className="size-1 rounded-full bg-[#06B6D4]" aria-hidden="true" />
+                  <span className="h-3 w-px bg-cyan-400/30" aria-hidden="true" />
                 )}
               </span>
             ))}
@@ -90,14 +90,7 @@ export function Hero() {
 
           {/* Social Proof */}
           <div className="mt-7 inline-flex flex-wrap items-center justify-center gap-2.5 rounded-full border border-cyan-400/20 bg-[#051317]/75 px-4 py-2 text-sm backdrop-blur-md">
-            <div className="flex items-center gap-0.5 text-[#2DD4BF]" role="img" aria-label="Avaliação 4,9 de 5 estrelas">
-              {Array.from({ length: 5 }).map((_, i) => (
-                <Star key={i} className="size-4 fill-current" aria-hidden="true" />
-              ))}
-            </div>
-            <span className="font-semibold text-[#ECFEFF]">4,9/5</span>
-            <span className="text-cyan-400/50" aria-hidden="true">•</span>
-            <span className="text-[#8FB5BE]">Mais de 6.200 usuários ativos no Noma Play</span>
+            <span className="text-[#8FB5BE]">2 telas simultâneas inclusas e teste grátis de 4 horas sem cartão</span>
           </div>
         </div>
 
